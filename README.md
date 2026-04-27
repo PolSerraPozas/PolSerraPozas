@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Pol 👋
 
-<!--
-**PolSerraPozas/PolSerraPozas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Applied Statistics student
+🥗 Background in Nutrition
+📊 Working with Python & R
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I am currently studying Applied Statistics and developing skills in data analysis using Python and R.
+
+My background in Nutrition gives me a strong foundation in health-related contexts, and I am interested in applying statistical methods to real-world data.
+
+---
+
+## 🧠 Skills
+
+* **Languages:** Python, R
+* **Libraries:** pandas, matplotlib
+* **Focus:** Data analysis, statistics, data cleaning
+
+---
+
+## 📂 Current Work
+
+I am building projects focused on:
+
+* Data exploration and visualization
+* Applying statistical methods
+* Working with real datasets
+
+---
+
+## 🎯 Interests
+
+* Health data
+* Applied statistics
+* Data-driven decision making
+
+---
+
+## 📫 Contact
+
+* GitHub: https://github.com/PolSerraPozas
