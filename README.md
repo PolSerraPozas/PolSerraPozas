@@ -1,43 +1,47 @@
 # Hi, I'm Pol 👋
 
-🎓 Applied Statistics student
-🥗 Background in Human Nutrition and Dietetics
-💊 Background in Pharmacy
-📊 Working with Python & R
+🎓 Applied Statistics Student
+📊 Data Analysis with Python & R
+🥗 Background in Nutrition & Pharmacy
 
 ---
 
 ## 🚀 About Me
 
-I am currently studying Applied Statistics and developing my skills in data analysis using Python and R.
+I am an Applied Statistics student with a multidisciplinary background in Nutrition and Pharmacy.
 
-With a background in Nutrition and Pharmacy, I have a strong foundation in health-related fields and a growing interest in applying statistical methods to real-world data.
+I am currently focused on developing strong skills in data analysis, statistical modeling, and working with real-world datasets using Python and R.
+
+I am particularly interested in applying data-driven approaches to health-related problems and decision-making.
 
 ---
 
 ## 🧠 Skills
 
-* **Languages:** Python, R
-* **Libraries:** pandas, matplotlib
-* **Focus:** Data analysis, statistics, data cleaning
+* **Programming:** Python, R
+* **Data Analysis:** pandas, data cleaning, exploratory data analysis (EDA)
+* **Visualization:** matplotlib
+* **Statistics:** hypothesis testing, probability, statistical modeling
 
 ---
 
-## 📂 Current Work
+## 📂 Projects
 
-I am currently working on projects focused on:
+I am currently building projects that demonstrate:
 
-* Data exploration and visualization
-* Applying statistical methods
-* Working with real-world datasets
+* Real-world data analysis
+* Data visualization and storytelling
+* Application of statistical methods
+
+*(Projects coming soon — actively working on them)*
 
 ---
 
 ## 🎯 Interests
 
-* Health data
-* Applied statistics
-* Data-driven decision making
+* Health Data Science
+* Applied Statistics
+* Data-Driven Decision Making
 
 ---
 
