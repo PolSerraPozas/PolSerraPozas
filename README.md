@@ -10,7 +10,7 @@
 
 I am an Applied Statistics student with a multidisciplinary background in Nutrition and Pharmacy.
 
-I am currently focused on developing strong skills in data analysis, statistical modeling, and working with real-world datasets using Python and R.
+I work with real-world datasets to perform data analysis, statistical modeling, and data visualization using Python and R.
 
 I am particularly interested in applying data-driven approaches to health-related problems and decision-making.
 
@@ -32,8 +32,6 @@ I am currently building projects that demonstrate:
 * Real-world data analysis
 * Data visualization and storytelling
 * Application of statistical methods
-
-*(Projects coming soon — actively working on them)*
 
 ---
 
